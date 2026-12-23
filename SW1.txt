@@ -1,0 +1,17 @@
+hostname SW1
+vlan 10
+ name SALES
+vlan 20
+ name ENG
+vlan 99
+ name NATIVE
+interface FastEthernet0/1
+ switchport mode access
+ switchport access vlan 10
+interface FastEthernet0/2
+ switchport mode access
+ switchport access vlan 20
+interface range GigabitEthernet0/1 - 2
+ switchport mode trunk
+ switchport trunk native vlan 99
+ switchport trunk allowed vlan 10,20,99
