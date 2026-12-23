@@ -5,6 +5,7 @@ Hands-on Cisco labs built in Packet Tracer while studying CCNA 200-301 material 
 | Lab | Topic | Skills |
 |---|---|---|
 | [Lab 01](labs/lab01-static-routing/) | Two-site static routing | IPv4 addressing, /30 links, static routes, hop-by-hop troubleshooting |
+| [Lab 02](labs/lab02-vlans-router-on-a-stick/) | VLANs, 802.1Q trunking, router-on-a-stick | VLANs, trunking, native VLAN, inter-VLAN routing, STP/CDP troubleshooting |
 
 ## Tools
 Cisco Packet Tracer · Cisco IOS (2911 routers, 2960 switches)
