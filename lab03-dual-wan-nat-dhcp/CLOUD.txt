@@ -1,0 +1,24 @@
+! CLOUD final config (Cisco 2911 in Packet Tracer)
+! Plays both carriers plus the HQ network.
+hostname CLOUD
+!
+interface GigabitEthernet0/0
+ description HQ LAN
+ ip address 192.168.20.1 255.255.255.0
+ no shutdown
+!
+interface GigabitEthernet0/1
+ description Starlink side
+ ip address 100.64.0.1 255.255.255.252
+ no shutdown
+!
+interface GigabitEthernet0/2
+ description Cellular private APN side
+ ip address 10.200.0.1 255.255.255.252
+ no shutdown
+!
+! Site LAN is only reachable through the private cellular network.
+ip route 192.168.10.0 255.255.255.0 10.200.0.2
+!
+lldp run
+end
